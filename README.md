@@ -36,15 +36,6 @@ npm run preview
 
 Hasil build berada di folder `dist/`.
 
-## Deploy gratis ke Vercel
-
-1. Extract ZIP ini.
-2. Buat repository baru di GitHub, lalu upload seluruh isi folder `kelolain` (bukan folder pembungkusnya).
-3. Buka https://vercel.com/new dan import repository tersebut.
-4. Framework preset: **Vite**. Build command: `npm run build`. Output directory: `dist`.
-5. Klik **Deploy**. Vercel akan memberikan URL publik.
-
-Alternatif Netlify: import repository di https://app.netlify.com/start, build command `npm run build`, publish directory `dist`.
 
 ## Teknologi
 
